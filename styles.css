@@ -222,6 +222,20 @@ main {
   border-left-color: transparent;
 }
 
+.timeline-item--planned {
+  border-left-style: dashed;
+}
+
+.timeline-item--planned::before {
+  background: var(--bg);
+  border-color: var(--bg);
+  box-shadow: 0 0 0 1px var(--border);
+}
+
+.timeline-item--planned h3 {
+  color: var(--text-muted);
+}
+
 .timeline-item time {
   color: var(--text-dim);
   font-family: "Cardo", serif;
